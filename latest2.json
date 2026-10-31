@@ -1,5 +1,10 @@
 [
   {
+    "date": "2026-10-31",
+    "content": "A new and improved CLEO 5.5 is available! <a href='https://github.com/cleolibrary/CLEO5/releases/v5.5.0'>Download</a>.",
+    "tags": ["cleo"]
+  },
+  {
     "date": "2026-09-26",
     "content": "Full conversion of GTA III Mission script to CLEO Redux is released! <a href='https://github.com/x87/gta3.ts'>Visit repository on GitHub</a>.",
     "tags": ["other"]
