@@ -1,5 +1,10 @@
 [
   {
+    "date": "2026-11-22",
+    "content": "CLEO 5 Dashboard 0.2.0 is released! Get live information about running scripts! <a href='https://github.com/x87/CLEO5-Dashboard'>Download</a>.",
+    "tags": ["cleo"]
+  },
+  {
     "date": "2026-10-31",
     "content": "A new and improved CLEO 5.5 is available! <a href='https://github.com/cleolibrary/CLEO5/releases/v5.5.0'>Download</a>.",
     "tags": ["cleo"]
