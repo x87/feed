@@ -1,5 +1,10 @@
 [
   {
+    "date": "2026-11-29",
+    "content": "CLEO Redux 1.6.0 with new Audio plugin and The Witcher 3: Wild Hunt support is out! <a href='https://github.com/cleolibrary/CLEO-Redux/releases/1.6.0'>Download</a>.",
+    "tags": ["cleo"]
+  },
+  {
     "date": "2026-11-22",
     "content": "CLEO 5 Dashboard 0.2.0 is released! Get live information about running scripts! <a href='https://github.com/x87/CLEO5-Dashboard'>Download</a>.",
     "tags": ["cleo"]
