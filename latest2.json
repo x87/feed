@@ -1,5 +1,10 @@
 [
   {
+    "date": "2026-12-27",
+    "content": "2026 in review: releases, new projects, and more! <a href='https://www.patreon.com/seemann/posts/2026-results-179546638'>Read</a>.",
+    "tags": ["other"]
+  },
+  {
     "date": "2026-11-29",
     "content": "CLEO Redux 1.6.0 with new Audio plugin and The Witcher 3: Wild Hunt support is out! <a href='https://github.com/cleolibrary/CLEO-Redux/releases/1.6.0'>Download</a>.",
     "tags": ["cleo"]
